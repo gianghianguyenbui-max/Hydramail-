@@ -4,3 +4,7 @@ Our tool uses C2 technology to control malicious behavior from hackers exploitin
 
 
 command to operate 
+git clone https://github.com/gianghianguyenbui-max/Hydramail-.git
+ls
+chmod +x hydma
+./hydma
